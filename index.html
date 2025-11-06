@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: Agente de IA</title>
+    <!-- Incluyendo Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Incluyendo Google Fonts (Poppins y Lato) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Incluyendo Font Awesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        /* Aplicando las fuentes personalizadas */
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #f1f5f9; /* Color de fondo gris claro (slate-100) */
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* Estilo para la línea de la línea de tiempo */
+        .timeline-line {
+            position: absolute;
+            top: 28px; /* Ajustado para alinear con el centro del círculo */
+            left: 12.5%; /* Empieza desde el centro del primer ítem */
+            width: 75%; /* Termina en el centro del último ítem */
+            height: 4px;
+            background-color: #c4b5fd; /* Color violeta claro (violet-300) */
+            z-index: 0;
+        }
+        
+        /* Ocultar la línea en pantallas pequeñas */
+        @media (max-width: 768px) {
+            .timeline-line {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-lg overflow-hidden">
+        
+        <!-- 1. Encabezado -->
+        <header class="p-8 bg-slate-800 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold text-white">Agente de IA para E-commerce</h1>
+        </header>
+        
+        <div class="p-6 md:p-10">
+
+            <!-- 2. Objetivo Principal -->
+            <section class="mb-10">
+                <h2 class="text-2xl font-bold text-violet-700 mb-4 flex items-center">
+                    <i class="fas fa-bullseye mr-3 text-3xl"></i>
+                    Objetivo Principal
+                </h2>
+                <p class="text-slate-700 text-lg leading-relaxed">
+                    Automatizar la interacción con clientes, gestionar consultas de productos, coordinar reservas de citas en el local físico y mantener la información de stock sincronizada en tiempo real.
+                </p>
+            </section>
+
+            <!-- 3. Funciones Clave -->
+            <section class="mb-10">
+                <h2 class="text-2xl font-bold text-violet-700 mb-6 text-center">Funciones Clave</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+                    
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-comments text-3xl text-violet-600 mt-1 w-8 text-center"></i>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-800">Atención Automatizada</h3>
+                            <p class="text-slate-600">Iniciar contacto con clientes desde anuncios e identificar sus necesidades.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-mobile-screen-button text-3xl text-violet-600 mt-1 w-8 text-center"></i>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-800">Gestión de Consultas</h3>
+                            <p class="text-slate-600">Responder preguntas sobre modelos y enviar imágenes dinámicas de productos.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-calendar-check text-3xl text-violet-600 mt-1 w-8 text-center"></i>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-800">Agendamiento de Citas</h3>
+                            <p class="text-slate-600">Confirmar producto y horario preferido para la reserva automática.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-user-check text-3xl text-violet-600 mt-1 w-8 text-center"></i>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-800">Confirmación de Datos</h3>
+                            <p class="text-slate-600">Solicitar y validar nombre y correo del cliente para confirmar la reserva.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-store text-3xl text-violet-600 mt-1 w-8 text-center"></i>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-800">Notificación Interna</h3>
+                            <p class="text-slate-600">Avisar proactivamente al local físico sobre cada reserva concretada.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-boxes-stacked text-3xl text-violet-600 mt-1 w-8 text-center"></i>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-800">Actualización de Stock</h3>
+                            <p class="text-slate-600">Permitir la modificación del inventario en tiempo real post-venta.</p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </section>
+            
+            <!-- 4. Ecosistema de Herramientas -->
+            <section class="mb-10 bg-slate-50 p-6 rounded-lg border border-slate-200">
+                <h2 class="text-2xl font-bold text-violet-700 mb-6 text-center">Ecosistema de Herramientas</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    
+                    <!-- Columna de Canales -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-800 text-center mb-4">Canales de Comunicación</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center bg-white p-3 rounded-lg shadow-sm border border-transparent hover:border-violet-500 transition-all">
+                                <i class="fab fa-whatsapp text-3xl text-green-500 w-10 text-center"></i>
+                                <span class="ml-4 text-lg text-slate-700 font-medium">WhatsApp (Futura Integración)</span>
+                            </div>
+                            <div class="flex items-center bg-white p-3 rounded-lg shadow-sm border border-transparent hover:border-violet-500 transition-all">
+                                <i class="fab fa-instagram text-3xl text-pink-500 w-10 text-center"></i>
+                                <span class="ml-4 text-lg text-slate-700 font-medium">Instagram (Primario)</span>
+                            </div>
+                            <div class="flex items-center bg-white p-3 rounded-lg shadow-sm border border-transparent hover:border-violet-500 transition-all">
+                                <i class="fas fa-comment-dots text-3xl text-purple-500 w-10 text-center"></i>
+                                <span class="ml-4 text-lg text-slate-700 font-medium">Manychat (CRM/Flujos)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Columna de Gestión -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-800 text-center mb-4">Gestión y Datos</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center bg-white p-3 rounded-lg shadow-sm border border-transparent hover:border-violet-500 transition-all">
+                                <i class="fas fa-file-excel text-3xl text-green-700 w-10 text-center"></i>
+                                <span class="ml-4 text-lg text-slate-700 font-medium">Google Sheets (Stock/Data)</span>
+                            </div>
+                            <div class="flex items-center bg-white p-3 rounded-lg shadow-sm border border-transparent hover:border-violet-500 transition-all">
+                                <i class="fas fa-calendar-alt text-3xl text-violet-500 w-10 text-center"></i>
+                                <span class="ml-4 text-lg text-slate-700 font-medium">Google Calendar (Citas)</span>
+                            </div>
+                            <div class="flex items-center bg-white p-3 rounded-lg shadow-sm border border-transparent hover:border-violet-500 transition-all">
+                                <i class="fas fa-brain text-3xl text-cyan-500 w-10 text-center"></i>
+                                <span class="ml-4 text-lg text-slate-700 font-medium">Modelos de IA (GPT, etc.)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </section>
+
+            <!-- 5. Flujo Operativo -->
+            <section class="pb-4">
+                <h2 class="text-2xl font-bold text-violet-700 mb-10 text-center">Flujo Operativo del Agente</h2>
+                
+                <div class="relative flex flex-col md:flex-row justify-between items-start pt-4 space-y-8 md:space-y-0">
+                    
+                    <!-- Línea de conexión (solo visible en escritorio) -->
+                    <div class="timeline-line hidden md:block"></div>
+                    
+                    <!-- Paso 1: Entrada -->
+                    <div class="relative z-10 flex flex-col items-center w-full md:w-1/4 px-2">
+                        <div class="w-14 h-14 rounded-full bg-violet-600 text-white flex items-center justify-center text-2xl font-bold shadow-lg border-4 border-white">1</div>
+                        <h3 class="font-bold text-lg mt-3 text-slate-800">Entrada</h3>
+                        <p class="text-sm text-slate-600 text-center">Cliente inicia interacción desde un anuncio.</p>
+                    </div>
+                    
+                    <!-- Paso 2: Cualificación -->
+                    <div class="relative z-10 flex flex-col items-center w-full md:w-1/4 px-2">
+                        <div class="w-14 h-14 rounded-full bg-violet-600 text-white flex items-center justify-center text-2xl font-bold shadow-lg border-4 border-white">2</div>
+                        <h3 class="font-bold text-lg mt-3 text-slate-800">Cualificación</h3>
+                        <p class="text-sm text-slate-600 text-center">Identifica el producto y asesora con la compra, teniendo en cuenta el stock.</p>
+                    </div>
+                    
+                    <!-- Paso 3: Gestión -->
+                    <div class="relative z-10 flex flex-col items-center w-full md:w-1/4 px-2">
+                        <div class="w-14 h-14 rounded-full bg-violet-600 text-white flex items-center justify-center text-2xl font-bold shadow-lg border-4 border-white">3</div>
+                        <h3 class="font-bold text-lg mt-3 text-slate-800">Gestión</h3>
+                        <p class="text-sm text-slate-600 text-center">Captura datos de contacto (CRM) y notifica al local.</p>
+                    </div>
+                    
+                    <!-- Paso 4: Cierre -->
+                    <div class="relative z-10 flex flex-col items-center w-full md:w-1/4 px-2">
+                        <div class="w-14 h-14 rounded-full bg-violet-600 text-white flex items-center justify-center text-2xl font-bold shadow-lg border-4 border-white">4</div>
+                        <h3 class="font-bold text-lg mt-3 text-slate-800">CTA</h3>
+                        <p class="text-sm text-slate-600 text-center">Agendamiento de cita para visita al local.</p>
+                    </div>
+                    
+                </div>
+            </section>
+            
+            <!-- 6. Footer -->
+            <footer class="mt-10 pt-6 border-t border-slate-200 text-center">
+                <p class="text-base text-slate-900">
+                    Un proyecto de 
+                    <a href="https://advantx.co" target="_blank" rel="noopener noreferrer" class="font-bold text-violet-700 hover:text-violet-600 transition-colors">
+                        AdvantX
+                    </a>
+                </p>
+            </footer>
+            
+        </div>
+    </div>
+
+</body>
+</html>  
